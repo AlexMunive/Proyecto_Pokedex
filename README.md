@@ -39,8 +39,8 @@ Tamagui es opcional en los requisitos y no se utiliza en este proyecto.
 1. Clona el repositorio y entra en la carpeta:
 
    ```bash
-   git clone https://github.com/AlexMunive/entregable5_oficial.git
-   cd entregable5_oficial
+   git clone https://github.com/AlexMunive/Proyecto_Pokedex.git
+   cd Proyecto_Pokedex
    ```
 
 2. Instala las dependencias:

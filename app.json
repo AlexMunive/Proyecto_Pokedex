@@ -19,6 +19,13 @@
         "backgroundColor": "#ef4444"
       }
     },
-    "plugins": ["expo-status-bar"]
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "166c8436-034c-42a2-92fd-5f9c213f788e"
+      }
+    }
   }
 }

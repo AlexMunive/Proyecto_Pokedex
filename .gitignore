@@ -8,9 +8,13 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+coverage/
 dist
 dist-ssr
 *.local
+*.tsbuildinfo
+.expo/
+.metro-health-check*
 
 # Editor directories and files
 .vscode/*
@@ -22,3 +26,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Native projects are generated with Expo prebuild and kept in the repository.

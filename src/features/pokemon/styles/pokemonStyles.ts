@@ -1,0 +1,372 @@
+import { StyleSheet } from "react-native";
+import { borders, fontSizes, fontWeights, spacing } from "../../../shared/styles/designTokens";
+import { lightColors } from "../../../shared/theme/theme";
+
+export const pokemonStyles = StyleSheet.create({
+  input: {
+    flex: 1,
+    minWidth: 0,
+    minHeight: 54,
+    paddingVertical: 0,
+    fontSize: fontSizes.md,
+  },
+  searchInputContainer: {
+    flex: 1,
+    minWidth: 0,
+    minHeight: 58,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: spacing.sm,
+    borderWidth: 1,
+    borderRadius: borders.sm,
+    paddingHorizontal: spacing.md,
+    shadowOffset: { width: 0, height: 3 },
+    shadowOpacity: 0.12,
+    shadowRadius: 6,
+  },
+  searchIcon: {
+    width: 20,
+    height: 20,
+  },
+  searchIconCircle: {
+    width: 14,
+    height: 14,
+    borderWidth: 2,
+    borderRadius: borders.pill,
+  },
+  searchIconHandle: {
+    position: "absolute",
+    width: 7,
+    height: 2,
+    left: 11,
+    top: 14,
+    transform: [{ rotate: "45deg" }],
+  },
+  error: {
+    marginTop: spacing.sm,
+    fontSize: fontSizes.sm,
+  },
+  listContent: {
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.xl,
+    paddingBottom: 0,
+    gap: spacing.lg,
+  },
+  cardRow: {
+    gap: spacing.md,
+  },
+  greeting: {
+    fontSize: fontSizes.h2,
+    fontWeight: fontWeights.black,
+  },
+  subtitle: {
+    marginTop: spacing.xs,
+    marginBottom: spacing.xl,
+    fontSize: fontSizes.sm,
+  },
+  searchRow: {
+    flexDirection: "row",
+    gap: spacing.md,
+  },
+  searchButton: {
+    borderRadius: borders.sm,
+    borderWidth: 1,
+    minHeight: 58,
+    paddingHorizontal: spacing.lg,
+    alignItems: "center",
+    justifyContent: "center",
+    flexDirection: "row",
+    gap: spacing.sm,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.24,
+    shadowRadius: 6,
+    elevation: 4,
+  },
+  searchButtonText: {
+    color: lightColors.onAccent,
+    fontWeight: fontWeights.extraBold,
+  },
+  searchButtonTextHidden: {
+    opacity: 0,
+  },
+  searchButtonLoading: {
+    position: "absolute",
+    top: 0,
+    right: 0,
+    bottom: 0,
+    left: 0,
+  },
+  sectionTitle: {
+    fontSize: fontSizes.lg,
+    fontWeight: fontWeights.extraBold,
+    marginTop: spacing.xxl,
+    marginBottom: spacing.md,
+  },
+  typeSelect: {
+    borderWidth: 1,
+    borderRadius: borders.sm,
+    overflow: "hidden",
+  },
+  typeButtons: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: spacing.sm,
+    padding: spacing.sm,
+  },
+  typeButton: {
+    minHeight: 44,
+    borderWidth: 1,
+    borderRadius: borders.pill,
+    paddingHorizontal: spacing.lg,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  typeButtonText: {
+    fontSize: fontSizes.md,
+    fontWeight: fontWeights.medium,
+    textTransform: "capitalize",
+  },
+  pagination: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingVertical: spacing.sm,
+  },
+  pageButton: {
+    borderRadius: borders.sm,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.md,
+  },
+  pageButtonText: {
+    color: lightColors.onAccent,
+    fontWeight: fontWeights.bold,
+  },
+  cardSurface: {
+    borderWidth: 4,
+    borderRadius: borders.md,
+  },
+  card: {
+    flex: 1,
+    padding: 0,
+    opacity: 0.9,
+    overflow: "hidden",
+    elevation: 3,
+    shadowOffset: { width: 0, height: 3 },
+    shadowOpacity: 0.14,
+    shadowRadius: 6,
+  },
+  imageArea: {
+    height: 138,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  image: {
+    width: 190,
+    height: 138,
+  },
+  cardContent: {
+    alignItems: "center",
+    paddingHorizontal: spacing.md,
+    paddingBottom: spacing.md,
+  },
+  name: {
+    marginTop: spacing.md,
+    fontSize: fontSizes.h3,
+    fontWeight: fontWeights.extraBold,
+    textTransform: "capitalize",
+    textAlign: "center",
+  },
+  cardTypes: {
+    marginTop: spacing.xs,
+    marginBottom: spacing.md,
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "center",
+    gap: spacing.sm,
+  },
+  typeBadge: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: spacing.xs,
+    borderRadius: borders.pill,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.xs,
+  },
+  typeBadgeIcon: {
+    width: 14,
+    height: 14,
+  },
+  typeBadgeText: {
+    fontSize: fontSizes.sm,
+    fontWeight: fontWeights.medium,
+    textTransform: "capitalize",
+  },
+  cardStats: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    width: "100%",
+    borderTopWidth: 1,
+    paddingTop: spacing.md,
+    rowGap: spacing.md,
+  },
+  cardStat: {
+    width: "33.3333%",
+    alignItems: "center",
+  },
+  cardStatLabelContainer: {
+    alignItems: "center",
+    maxWidth: "100%",
+  },
+  cardStatIcon: {
+    width: 14,
+    height: 14,
+  },
+  cardStatLabel: {
+    minHeight: 28,
+    fontSize: fontSizes.xs,
+    lineHeight: 14,
+    textAlign: "center",
+  },
+  cardStatLabelWithIcon: {
+    minHeight: 14,
+  },
+  cardStatValue: {
+    marginTop: spacing.xs,
+    fontSize: fontSizes.sm,
+  },
+  row: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "center",
+    gap: spacing.sm,
+  },
+  facts: {
+    flexDirection: "row",
+    borderRadius: borders.md,
+    marginTop: spacing.lg,
+    paddingVertical: spacing.xl,
+  },
+  fact: {
+    flex: 1,
+    alignItems: "center",
+  },
+  factValue: {
+    fontWeight: fontWeights.extraBold,
+    fontSize: fontSizes.lg,
+  },
+  factLabel: {
+    fontSize: fontSizes.sm,
+    marginTop: spacing.xs,
+  },
+  ability: {
+    minWidth: "46%",
+    padding: spacing.md,
+  },
+  abilityName: {
+    fontWeight: fontWeights.bold,
+    textTransform: "capitalize",
+  },
+  hidden: {
+    fontSize: fontSizes.xs,
+    marginTop: spacing.xs,
+  },
+  stats: {
+    borderRadius: borders.md,
+    padding: spacing.lg,
+    gap: spacing.md,
+  },
+  statLabels: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+  },
+  statName: {
+    fontSize: fontSizes.sm,
+    textTransform: "capitalize",
+  },
+  statValue: {
+    fontSize: fontSizes.sm,
+    fontWeight: fontWeights.extraBold,
+  },
+  track: {
+    height: 8,
+    overflow: "hidden",
+    borderRadius: borders.xs,
+  },
+  progress: {
+    height: 8,
+    borderRadius: borders.xs,
+  },
+  movesTitleRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
+  moves: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: spacing.sm,
+    borderRadius: borders.md,
+    marginTop: spacing.md,
+    padding: spacing.md,
+  },
+  move: {
+    borderWidth: 1,
+    borderRadius: borders.sm,
+    overflow: "hidden",
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    fontSize: fontSizes.sm,
+    textTransform: "capitalize",
+  },
+  movePagination: {
+    width: "100%",
+    flexDirection: "row",
+    justifyContent: "space-between",
+    marginTop: spacing.sm,
+  },
+  moveButton: {
+    borderRadius: borders.sm,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.md,
+  },
+  moveButtonText: {
+    color: lightColors.onAccent,
+    fontWeight: fontWeights.bold,
+  },
+  detailsContent: {
+    padding: spacing.lg,
+    paddingBottom: spacing.xxxxl,
+  },
+  hero: {
+    alignItems: "center",
+    borderRadius: borders.lg,
+    padding: spacing.xl,
+  },
+  detailsImage: {
+    width: 210,
+    height: 190,
+  },
+  detailsNumber: {
+    fontSize: fontSizes.sm,
+    marginTop: spacing.sm,
+  },
+  detailsName: {
+    fontSize: fontSizes.h1,
+    fontWeight: fontWeights.black,
+    textTransform: "capitalize",
+    marginTop: spacing.xs,
+  },
+  detailsType: {
+    color: lightColors.onAccent,
+    borderRadius: borders.sm,
+    overflow: "hidden",
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.sm,
+    fontWeight: fontWeights.bold,
+    textTransform: "capitalize",
+  },
+  detailsHidden: {
+    fontSize: fontSizes.xs,
+    marginTop: spacing.xs,
+  },
+});

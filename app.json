@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Pokédex",
+    "slug": "pokedex-mobile",
+    "scheme": "pokedex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./src/shared/assets/images/pokeball.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.entregable5.pokedex"
+    },
+    "android": {
+      "package": "com.entregable5.pokedex",
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/shared/assets/images/pokeball.png",
+        "backgroundColor": "#ef4444"
+      }
+    },
+    "plugins": ["expo-status-bar"]
+  }
+}
